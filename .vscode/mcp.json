@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "invgate-reporting": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/mcp-server/server.js"
+      ]
+    },
+    "invgate-reporting-http": {
+      "type": "sse",
+      "url": "http://localhost:3100/sse"
+    }
+  }
+}
